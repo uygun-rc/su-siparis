@@ -42,6 +42,20 @@ npx cap open android   # Android Studio'da aç
 Arayüzün ilk taslağını Figma'da hazırladım, ardından sipariş, ödeme, muhasebe ve ayarlar mantığını TypeScript ile yazdım.
 Arayüz bileşenleri [shadcn/ui](https://ui.shadcn.com/) (MIT) kullanır.
 
+
+---
+
+## 🇬🇧 English
+
+**Water Orders** is a mobile app for a water distributor to manage daily orders, deliveries, customers and the cash register from one screen.
+Built with web technologies and packaged as an Android app with Capacitor.
+
+**Features:** active order cards with customer, address, time and items · single or bulk order entry · payment confirmation and delivered list · cash screen with daily/weekly/monthly revenue, cash/card split and credit list · customer directory · price settings with one-tap bulk price increase · offline storage (localStorage).
+
+**Status:** the order flow works end to end; cash and customer screens currently use sample data and will be wired to real order data next.
+
+**Tech:** React · TypeScript · Vite · Tailwind CSS · shadcn/ui · React Router · Capacitor (Android)
+
 ---
 
 Geliştiren: **Recep Can Uygun** · [rcuygun.art](https://rcuygun.art)
